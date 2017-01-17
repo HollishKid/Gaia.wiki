@@ -15,16 +15,35 @@ Les quelques lignes ci-dessous ont pour but de vous guider dans ce processus.
 ### Pré-requis
 
 1 - Vu que nous n'utilisons que des fichiers .yml et .sk, le plus facile est de travailler, comme à notre habitude sur Notepad++. [(ici)](https://notepad-plus-plus.org/fr/)  
+
 2 - Il faut avoir un compte GitHub (je ne vous ferais pas l'offense d'un lien).  
+
 3 - Avoir téléchargé et installé GitHub Desktop pour plus de facilité. [(ici)](https://desktop.github.com/)  
 
 ### Installer un clone local
 
-1 - 
+1 - Lorsque vous avez reçu votre invitation de collaboration sur le projet, lancez GitHub Desktop. Cliquez sur le "+" en haut à gauche. Gaia devrait être présent comme sur l'image ci-dessous.
 
 ![GitHub Instal](http://files.enjin.com/1186825/Ressources/githubinstal.jpg)
 
-1- Avoir un compte sur GitHub 2-
-1- Le code final est dans le tronc qui s'appelle "master".  
-2- Chacun peut créer une branche. Cette branche pourra être édité à son aise. Le "master" n'en sera pas affecté.  
-3- Une fois que vous aurez terminé de modifier votre branche, demandez un "pull request". Cette action consiste à demander à ce que votre branche soit intégrée directement au tronc "master". Avant cette fusion chacun pourra relire le code et le commenter.
+Cliquez sur le "Gaia".  
+On devrait vous demander de définir le dossier local de code. Choisissez le judicieusement, ce sera comme un dossier DropBox, synchronisé avec le site sur lequel se trouve le code.  
+
+2 - Créez une nouvelle branche en cliquant sur l'icône avec les trois bulles vides, en haut à gauche. Donnez votre nouvelle branche un nom distinctif (votre psuedo par exemple).  
+
+![GitHub Instal](http://files.enjin.com/1186825/Ressources/githubinstal2.jpg)
+
+Bravo ! Vous êtes prêt à modifier le code !
+
+3 - Cliquez ensuite sur "update from master" en vous assurant d'être bien dans _votre_ branche. Il est crucial de ne _jamais_ travailler directement dans la branche "master". Sur l'image au dessus, vous voyez la branche "Hollish" juste à droite du symbole pour créer une nouvelle branche. Vous devriez avoir le code dans votre dossier local, qui devrait ressembler à ceci :
+
+![GitHub Instal3](http://files.enjin.com/1186825/Ressources/githubinstal3.jpg)
+
+
+***
+
+### Modifier le code et le mettre sur GitHub
+
+1 - Il vous suffit désormais de modifier vos fichiers dans votre dossier local avec notepad++. Enregistrez vos modifications. Ces modifications devraient apparaître automatiquement sur GitHub Desktop ;
+
+![](http://files.enjin.com/1186825/Ressources/githubinstal5.jpg)
