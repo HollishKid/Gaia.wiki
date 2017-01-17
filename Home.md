@@ -15,8 +15,14 @@ Les quelques lignes ci-dessous ont pour but de vous guider dans ce processus.
 ### Pré-requis
 
 1 - Vu que nous n'utilisons que des fichiers .yml et .sk, le plus facile est de travailler, comme à notre habitude sur Notepad++. [(ici)](https://notepad-plus-plus.org/fr/)  
-2 - Il faut avoir un compte GitHub (je ne vous ferais pas l'offense d'un lien).
+2 - Il faut avoir un compte GitHub (je ne vous ferais pas l'offense d'un lien).  
 3 - Avoir téléchargé et installé GitHub Desktop pour plus de facilité. [(ici)](https://desktop.github.com/)  
+
+### Installer un clone local
+
+1 - 
+
+![GitHub Instal](http://files.enjin.com/1186825/Ressources/githubinstal.jpg)
 
 1- Avoir un compte sur GitHub 2-
 1- Le code final est dans le tronc qui s'appelle "master".  
