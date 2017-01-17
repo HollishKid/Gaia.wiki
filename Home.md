@@ -47,3 +47,8 @@ Bravo ! Vous êtes prêt à modifier le code !
 1 - Il vous suffit désormais de modifier vos fichiers dans votre dossier local avec notepad++. Enregistrez vos modifications. Ces modifications devraient apparaître automatiquement sur GitHub Desktop ;
 
 ![](http://files.enjin.com/1186825/Ressources/githubinstal5.jpg)
+
+2 - L'image au dessus montre que j'ai ajouté (en vert) un message et que j'en ai retiré un autre (rouge) dans le fichier events.yml de hollish.  
+Pour synchroniser vos fichiers avec le GitHub, cliquez sur "sync" en haut à droite.  
+Pour une fois que vous avez terminé votre session de travail, vous devez effectuer un _commit_ pour définitivement intégrer votre code dans votre branche.  
+Un _commit_ se fait en remplissant le formulaire "Summary" et "Description", en dessous de la liste des modifications que vous avez effectuées. Cliquez ensuite sur "Commit to" et assurez vous que ce soit dans _votre_ branche.
