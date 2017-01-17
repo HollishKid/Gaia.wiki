@@ -51,4 +51,20 @@ Bravo ! Vous êtes prêt à modifier le code !
 2 - L'image au dessus montre que j'ai ajouté (en vert) un message et que j'en ai retiré un autre (rouge) dans le fichier events.yml de hollish.  
 Pour synchroniser vos fichiers avec le GitHub, cliquez sur "sync" en haut à droite.  
 Pour une fois que vous avez terminé votre session de travail, vous devez effectuer un _commit_ pour définitivement intégrer votre code dans votre branche.  
-Un _commit_ se fait en remplissant le formulaire "Summary" et "Description", en dessous de la liste des modifications que vous avez effectuées. Cliquez ensuite sur "Commit to" et assurez vous que ce soit dans _votre_ branche.
+Un _commit_ se fait en remplissant le formulaire "Summary" et "Description", en dessous de la liste des modifications que vous avez effectuées. Cliquez ensuite sur "Commit to" et assurez vous que ce soit dans _votre_ branche.  
+
+3 - Votre code est maintenant synchronisé avec le site, sur lequel vous pouvez consulter le code final dans _master_, ainsi que les autres branches et _tous_ les _commit_ qui ont été effectués dans toutes les branches. En français ça donne "regarder comment les autres ont modifié leur code" ;P  
+
+4 - Finalement, vous avez _commit_ tous vos changements, votre quête ou nouveau skript est prêt pour être _merge_ avec le master. Pour _merge_ votre branche (entendez "fusionner votre travail avec le code du master") votre devez créer un _pull request_.  
+Même processus qu'un simple commit, mais cette fois votre demande sera soumise à l'approbation de la communauté. Vous pourrez vous même suivre les demandes de pull request des autres sur le site, dans l'onglet du même nom.  
+Une fois qu'un pull request est approuvé par au moins 1 autre collaborateur, il pourra être intégré dans le master.  
+
+5 - BRAVO ! :tada:   
+Votre branche est intégré dans l'arbre ! Plus qu'à faire la fête !  
+Vous pouvez maintenant à nouveau "Update from master" pour mettre à jour votre fichier local avec les dernières créations des autres collaborateurs ! =)
+
+## Notes
+
+- Ne jamais _commit_ directement dans le master.
+- Veiller à ne pas cliquer sur _update from master_ tant que vous n'avez pas _merge_ votre branche dans le master.
+
