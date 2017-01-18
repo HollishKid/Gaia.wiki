@@ -34,10 +34,10 @@ Pensez à le vérifier systématiquement [ici](http://yaml-online-parser.appspot
 
 Une conversation est assignée à un PNJ dans le fichier _main.ml_ depuis votre package. Il vous faut connaître l'ID du PNJ pour lui assigner une conversation. Ci-dessous un extrait du main du _package_ default du serveur. On y voit que le PNJ avec l'ID 1 a la conversation "amiral".
 
-`npcs:  `
-   `'1': amiral  `
-   `'12': pattefol  `
-   `'13': bill  `
+`npcs:`
+   `'1': amiral`
+   `'12': pattefol`
+   `'13': bill`
    `'14': boy`  
 
 Dans le dossier conversations, il existe alors un fichier "amiral.yml".
