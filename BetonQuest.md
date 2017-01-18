@@ -18,6 +18,7 @@ Nous allons d'abord regarder comment assigner une conversation à un PNJ, puis n
 ### Pré-requis
 
 - Tous les fichiers sont ici de type ".yml". Ce format nécessite une indentation _exacte_ : aucune tabulation, mais uniquement des espaces.  
+- Proscrire l'utilisation de majuscules et de caractères spéciaux (AUSSI les accents !) dans les noms internes, noms de fichier ou de dossier. [Toute erreur repérée de ce type méritera du foutage de gueule.]
 - Veiller au respect de l'apostrophe ; un en début et un en fin de phrase. Si vous voulez utiliser des apostrophes dans votre conversation, soit vous retirez les apostrophes en début et en fin de phrase, soit vous _doublez_ les apostrophes que vous souhaitez afficher. Par exemple:
 
 >event_interne: 'message Ceci est un message sans apostrophes.'  
@@ -46,7 +47,7 @@ Dans le dossier conversations, il existe alors un fichier "amiral.yml".
 Ce paragraphe sert pour expliquer comment structurer une conversation. Voyons d'abord les choses _incontournables_ dans un fichier de conversation. Reprenons l'exemple de l'Amiral.  
 
 >quester: Amiral  
->first: [on va voir ça de suite !]
+>first: [on va voir ça de suite !]  
 >stop: false  
 >NPC_options:  
 >player_options:  
@@ -66,4 +67,52 @@ Reprenons l'Amiral et faisons le saluer le joueur dès qu'il l'aborde.
 >player_options:  
 
 Qu'est-ce qu'il se passe ici ?  
-Au moment ou le joueur clique sur le PNJ, le PNJ va répondre par le "first". Or, dans le first nous avons indiqué comme option "start". (Notons qu'on aurait pu l'appeler tralalablalbla ou encore samereenstringdeguere que ç'aurait été pareil.)
+Au moment ou le joueur clique sur le PNJ, le PNJ va répondre par le "first". Or, dans le first nous avons indiqué comme option "start". (Notons qu'on aurait pu l'appeler tralalablalbla ou encore samereenstringdeguere que ç'aurait été pareil.) Donc notre PNJ va dire "Bonjour %player% ! Je m'appelle Amiral !" au moment où il est _cliqué_.  
+
+Et kesako que "%player%" ? C'est moche comme tout ?!  
+Oui, mais vous vous doutez que c'est la structure d'une _variable_ dans BetonQuest. En d'autres termes, %player% sera toujours remplacé par le nom du joueur qui interagit avec le PNJ.  
+
+Voilà pour la structure très basique d'un fichier de conversation. Théoriquement, ce que nous avons écrit à l'instant suffit pour être accepté par le plugin sans aucun souci. Mais, avouons que c'est pauvre. Ajoutons du contenu !  
+
+### Laisser le joueur répondre
+
+Reprenons notre exemple et donnons la possibilité au joueur de répondre. Vous connaissez la tête qu'ont les conversations In-Game ; le PNJ dit quelque chose et le joueur peut répondre en cliquant sur une des options proposées. Créons des options ! Nous appellerons les options des _pointers_.
+
+>quester: Amiral  
+>first: start  
+>stop: false  
+>NPC_options:  
+>  start:  
+>    text: Bonjour %player% ! Je m'appelle Amiral !  
+>    pointer: reponse1,reponse2  <----------------------- Nous donnons deux options au joueur.
+>player_options:  
+>  reponse1:  <-------------------------------------------------------- Indentation de 2 espaces.  
+>    text: Enchanté je m'appelle %player% !  <------------------------- Indentation de 4 espaces.  
+>  reponse2:  <-------------------------------------------------------- Indentation de 2 espaces.  
+>    text: Je ne vous connais pas, je ne vous dirais pas mon nom !  <-- Indentation de 4 espaces.  
+
+On remarque que la structure des options reste toujours la même. Nous avons placé les options du joueur dans les "player_options" et nous avons correctement indenté. Ainsi le joueur peut répondre par une des deux réponses.  
+On va ajouter désormais un _event_.  
+Un _event_ est un évènement qui peut être lancé à n'importe quel moment de la conversation (liste complète des évènements possibles en fin de tuto). Nous allons imaginer que si le joueur refuse de donner son nom, le PNJ inflige des dégâts au joueur, en revanche si le joueur est gentil le PNJ lui donne des sous. Nous modifions alors la conversation comme suit.  
+
+>quester: Amiral  
+>first: start  
+>stop: false  
+>NPC_options:  
+>  start:  
+>    text: Bonjour %player% ! Je m'appelle Amiral !  
+>    pointer: reponse1,reponse2  
+>player_options:  
+>  reponse1:   
+>    text: Enchanté je m'appelle %player% !  
+>    event: argent  <------------------------------------------------- Nom _interne_ de l'event
+>  reponse2:    
+>    text: Je ne vous connais pas, je ne vous dirais pas mon nom !  
+>    event: degats  <------------------------------------------------- Nom _interne_ de l'event
+
+Ensuite nous devrons ouvrir dans notre _package_ le _events.yml_.  
+Nous écrivons dans ce fichier :  
+
+>argent: money 100  
+>degats: damage 10  
+
