@@ -46,11 +46,11 @@ Dans le dossier conversations, il existe alors un fichier "amiral.yml".
 
 Ce paragraphe sert pour expliquer comment structurer une conversation. Voyons d'abord les choses _incontournables_ dans un fichier de conversation. Reprenons l'exemple de l'Amiral.  
 
-`quester: Amiral  `
-`first: [on va voir ça de suite !]  `
-`stop: false  `
-`NPC_options:  `
-`player_options: ` 
+quester: Amiral  
+first: [on va voir ça de suite !]  
+stop: false 
+NPC_options:  
+player_options:  
 
 Ces choses là devront toujours être présents dans un fichier de conversation.  
 Le _quester_, c'est le nom qu'aura le PNJ lorsqu'il parlera (on choisira le même que ce qu'il a au dessus de la tête !), _stop_ une option à laisser tel quel et ensuite les deux gros "blocs" que vont constituer toutes les conversations. En effet, une conversation est un aller retour, un ping-pong constant entre PNJ et joueur.  
@@ -58,13 +58,13 @@ Hé mais attends ! Il a pas parlé de l'option _first_ !
 Il faut d'abord comprendre comment structurer les répliques d'un PNJ avant de pouvoir se servir d'un first.  
 Reprenons l'Amiral et faisons le saluer le joueur dès qu'il l'aborde.  
 
-`quester: Amiral  `
-`first: start  <------------------------------------ On a ajouté "first", qu'on appellera "nom interne de l'option")  `
-`stop: false  `
-`NPC_options:  `
-  `start:  <------------------------------------------ Qui se retrouve ici (indentation de 2 espaces !)  `
-    `text: Bonjour %player% ! Je m'appelle Amiral ! <---- Indentation de 4 espaces ici.`
-`player_options:`  
+quester: Amiral  
+first: start  <------------------------------------ On a ajouté "first", qu'on appellera "nom interne de l'option")  
+stop: false  
+NPC_options:  
+  start:  <------------------------------------------ Qui se retrouve ici (indentation de 2 espaces !)  
+    text: Bonjour %player% ! Je m'appelle Amiral ! <---- Indentation de 4 espaces ici.
+player_options:  
 
 Qu'est-ce qu'il se passe ici ?  
 Au moment ou le joueur clique sur le PNJ, le PNJ va répondre par le "first". Or, dans le first nous avons indiqué comme option "start". (Notons qu'on aurait pu l'appeler tralalablalbla ou encore samereenstringdeguere que ç'aurait été pareil.) Donc notre PNJ va dire "Bonjour %player% ! Je m'appelle Amiral !" au moment où il est _cliqué_.  
