@@ -56,7 +56,9 @@ Un _commit_ se fait en remplissant le formulaire "Summary" et "Description", en 
 3 - Votre code est maintenant synchronisé avec le site, sur lequel vous pouvez consulter le code final dans _master_, ainsi que les autres branches et _tous_ les _commit_ qui ont été effectués dans toutes les branches. En français ça donne "regarder comment les autres ont modifié leur code" ;P  
 
 4 - Finalement, vous avez _commit_ tous vos changements, votre quête ou nouveau skript est prêt pour être _merge_ avec le master. Pour _merge_ votre branche (entendez "fusionner votre travail avec le code du master") votre devez créer un _pull request_.  
-Même processus qu'un simple commit, mais cette fois votre demande sera soumise à l'approbation de la communauté. Vous pourrez vous même suivre les demandes de pull request des autres sur le site, dans l'onglet du même nom.  
+Même processus qu'un simple commit, mais cette fois votre demande sera soumise à l'approbation de la communauté. 
+Le bouton pour créer un _pull request_ se situe en haut à droite de l'interface de GitHub Desktop.
+Vous pourrez vous même suivre les demandes de pull request des autres sur le site, dans l'onglet du même nom.  
 Une fois qu'un pull request est approuvé par au moins 1 autre collaborateur, il pourra être intégré dans le master.  
 
 5 - BRAVO ! :tada:   
@@ -66,5 +68,4 @@ Vous pouvez maintenant à nouveau "Update from master" pour mettre à jour votre
 ## Notes
 
 - Ne jamais _commit_ directement dans le master.
-- Veiller à ne pas cliquer sur _update from master_ tant que vous n'avez pas _merge_ votre branche dans le master.
-
+- Rester à jour du _master_ pour ne pas avoir de conflits lorsque vous demandez un _pull request_.
