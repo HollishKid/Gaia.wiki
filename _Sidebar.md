@@ -1,1 +1,1 @@
-[Home](http://212.129.9.12:40151/#)
+# [Home](https://github.com/HollishKid/Gaia/wiki)
