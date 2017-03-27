@@ -1,6 +1,6 @@
 ## [Home](https://github.com/HollishKid/Gaia/wiki)
 
-### [GitHub](https://github.com/HollishKid/Gaia/GitHub)
+### [GitHub](https://github.com/HollishKid/Gaia/wiki/GitHub)
 
 ### [FTP](https://github.com/HollishKid/Gaia/wiki/FTP)
 
