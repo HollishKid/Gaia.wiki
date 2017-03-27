@@ -1,16 +1,13 @@
-# Gaïa
-
-Cet espace de collaboration est réservé au développeurs de Gaïa.  
-Son seul but est de favoriser la collaboration plus simple, simultanée et intégrée de nos codes BetonQuest, Skript, ChestCommands ou autres.
+# Pourquoi GitHub ?
 
 ***
 
-## Pourquoi GitHub ?
  Contrairement à un FTP ou un DropBox, cette plateforme nous permet de travailler sur le même projet, sans qu'on ne puisse écrire du code les uns par dessus les autres. Le principe est simple ; voyons le code comme un arbre. Le code final constitue le _tronc_ de cet arbre. Lorsqu'un créateur veut créer ou modifier du code, il crée une _branche_ temporaire. Une fois que le créateur a fini de travailler sur son projet (nouvelle quête, nouveau Skript, ...) et qu'il est prêt à être intégré au tronc principal il peut en faire la demande.  
 Chaque demande sera alors examinée par la communauté et on peut en discuter, améliorer, aider ou changer à nouveau la proposition. Seulement une fois que le code a été validé par tous, il pourra être intégré dans le _tronc_ principal.  
 Les quelques lignes ci-dessous ont pour but de vous guider dans ce processus.
 
 ***
+
 
 ### Pré-requis
 
@@ -61,7 +58,7 @@ Le bouton pour créer un _pull request_ se situe en haut à droite de l'interfac
 Vous pourrez vous même suivre les demandes de pull request des autres sur le site, dans l'onglet du même nom.  
 Une fois qu'un pull request est approuvé par au moins 1 autre collaborateur, il pourra être intégré dans le master.  
 
-5 - BRAVO ! :tada:   
+5 - BRAVO ! :tada: 
 Votre branche est intégré dans l'arbre ! Plus qu'à faire la fête !  
 Vous pouvez maintenant à nouveau "Update from master" pour mettre à jour votre fichier local avec les dernières créations des autres collaborateurs ! =)
 
