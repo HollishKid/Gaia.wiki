@@ -1,7 +1,5 @@
 # Pourquoi GitHub ?
 
-***
-
  Contrairement à un FTP ou un DropBox, cette plateforme nous permet de travailler sur le même projet, sans qu'on ne puisse écrire du code les uns par dessus les autres. Le principe est simple ; voyons le code comme un arbre. Le code final constitue le _tronc_ de cet arbre. Lorsqu'un créateur veut créer ou modifier du code, il crée une _branche_ temporaire. Une fois que le créateur a fini de travailler sur son projet (nouvelle quête, nouveau Skript, ...) et qu'il est prêt à être intégré au tronc principal il peut en faire la demande.  
 Chaque demande sera alors examinée par la communauté et on peut en discuter, améliorer, aider ou changer à nouveau la proposition. Seulement une fois que le code a été validé par tous, il pourra être intégré dans le _tronc_ principal.  
 Les quelques lignes ci-dessous ont pour but de vous guider dans ce processus.
@@ -16,6 +14,8 @@ Les quelques lignes ci-dessous ont pour but de vous guider dans ce processus.
 2 - Il faut avoir un compte GitHub (je ne vous ferais pas l'offense d'un lien).  
 
 3 - Avoir téléchargé et installé GitHub Desktop pour plus de facilité. [(ici)](https://desktop.github.com/)  
+
+***
 
 ### Installer un clone local
 
@@ -61,6 +61,8 @@ Une fois qu'un pull request est approuvé par au moins 1 autre collaborateur, il
 5 - BRAVO ! :tada: 
 Votre branche est intégré dans l'arbre ! Plus qu'à faire la fête !  
 Vous pouvez maintenant à nouveau "Update from master" pour mettre à jour votre fichier local avec les dernières créations des autres collaborateurs ! =)
+
+***
 
 ## Notes
 
