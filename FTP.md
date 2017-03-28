@@ -24,7 +24,7 @@ Téléchargez puttygen [(ici)](http://www.chiark.greenend.org.uk/~sgtatham/putty
 - Cliquer sur Generate (déplacer la souris dans le cadre gris pendant l'opération).
 - Indiquer une passphrase pour protéger la clé par un mot de passe. (comme un mot de passe, à ne pas oublier !)
 - Enregistrer la clé privée "Save private key", donner un nom à ce fichier (id_rsa par exemple).
-_Le fichier de clé privée est précieux, unique, non regénérable, personnel et secret_
+_Le fichier de clé privée est précieux, unique, non regénérable, personnel et secret._
 - Enregistrer la clé publique et transmettez là au gestionnaire réseau, crashoz.
 
 ### Obtenir un accès SFTP.
