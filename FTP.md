@@ -30,7 +30,7 @@ Téléchargez puttygen [(ici)](http://www.chiark.greenend.org.uk/~sgtatham/putty
 
 Pour les utilisateurs de FileZilla (ou similaires), démarrez votre logiciel.
 
-- Dans "Fichier" -> "Gestionnaire de sites" entrez l'hôte "vps391858.ovh.net" port "22".
+- Dans "Fichier" -> "Gestionnaire de sites" entrez l'hôte "gaia-craft.fr" port "22".
 - Dans protocole choisissez "Fichier de clé".
 - Dans identifiant entrez "gaiadev".
 - Dans fichier de clé sélectionnez le fichier contenant votre clé _secrète_ (id_rsa en suivant l'exemple).
