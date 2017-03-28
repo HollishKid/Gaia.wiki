@@ -27,6 +27,8 @@ Téléchargez puttygen [(ici)](http://www.chiark.greenend.org.uk/~sgtatham/putty
 _Le fichier de clé privée est précieux, unique, non regénérable, personnel et secret._
 - Enregistrer la clé publique et transmettez là au gestionnaire réseau, crashoz.
 
+***
+
 ### Obtenir un accès SFTP.
 
 Pour les utilisateurs de FileZilla (ou similaires), démarrez votre logiciel.
