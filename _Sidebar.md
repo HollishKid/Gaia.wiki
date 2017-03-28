@@ -1,7 +1,7 @@
 ## [Home](https://github.com/HollishKid/Gaia/wiki)
 
-### [GitHub](https://github.com/HollishKid/Gaia/wiki/GitHub)
+- ### [GitHub](https://github.com/HollishKid/Gaia/wiki/GitHub)
 
-### [FTP](https://github.com/HollishKid/Gaia/wiki/FTP)
+- ### [FTP](https://github.com/HollishKid/Gaia/wiki/FTP)
 
-### [BetonQuest](https://github.com/HollishKid/Gaia/wiki/BetonQuest)
+- ### [BetonQuest](https://github.com/HollishKid/Gaia/wiki/BetonQuest)
