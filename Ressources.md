@@ -122,7 +122,7 @@ Mobs Elites:
 3 -> 3 + 1  
 4 -> 4 + 2  
 etc...  
-=> MobLvl + MobLvl/2  
+=> MobLvl*1,5  
   
 Boss:  
 1 -> 2  
