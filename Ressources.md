@@ -105,28 +105,28 @@ LORE:
 
 ***
 
-Droprate d'Exp:
-
-Moblvl -> Exp
-
-Mobs normaux:
-1 -> 0
-2 -> 1
-3 -> 2
-etc...
-=> MobLvl - 1
-
-Mobs Elites:
-1 -> 1 + 0
-2 -> 2 + 1
-3 -> 3 + 1
-4 -> 4 + 2
-etc...
-=> MobLvl + MobLvl/2
-
-Boss:
-1 -> 2
-2 -> 4
-3 -> 6
-etc...
-=> MobLvl*2
+Droprate d'Exp:  
+  
+Moblvl -> Exp  
+  
+Mobs normaux:  
+1 -> 0  
+2 -> 1  
+3 -> 2  
+etc...  
+=> MobLvl - 1  
+  
+Mobs Elites:  
+1 -> 1 + 0  
+2 -> 2 + 1  
+3 -> 3 + 1  
+4 -> 4 + 2  
+etc...  
+=> MobLvl + MobLvl/2  
+  
+Boss:  
+1 -> 2  
+2 -> 4  
+3 -> 6  
+etc...  
+=> MobLvl*2  
