@@ -3,6 +3,8 @@
 Vous trouverez sur cette page les différentes "ressources" de développement.
 Par _ressource_, entendez les différentes conventions pour harmoniser nos stuffs, quêtes, ...
 
+***
+
 - Commun (Blanc &f)
 
 Attributes:
