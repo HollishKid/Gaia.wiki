@@ -13,7 +13,7 @@ KnockbackResistance: 0
 Options:
 Repairable: false
 Enchantments:
-- ENCHANT:+1 (MAX)
+ENCHANT:+1 (MAX)
 
 Armes:
 MainHand:
@@ -31,7 +31,7 @@ KnockbackResistance: 0
 Options:
 Repairable: false
 Enchantments:
-- ENCHANT:+2 (MAX)
+ENCHANT:+2 (MAX)
 
 Armes:
 MainHand:
@@ -48,8 +48,8 @@ Armor: +4 à 6 (MAX)
 Health: +3 à 4 (MAX)
 KnockbackResistance: 1 à 3%
 Enchantments:
-- ENCHANT:+3 (MAX)
-- ENCHANT:+1 (MAX)
+ENCHANT:+3 (MAX)
+ENCHANT:+1 (MAX)
 
 Armes:
 MainHand:
@@ -65,8 +65,8 @@ Armor: +7 à 9 (MAX)
 Health: +4 à 5 (MAX)
 KnockbackResistance: 3 à 5%
 Enchantments:
-- ENCHANT:+3 (MAX)
-- ENCHANT:+3 (MAX)
+ENCHANT:+3 (MAX)
+ENCHANT:+3 (MAX)
 
 Armes:
 MainHand:
@@ -82,9 +82,9 @@ Armor: +10 à 15 (MAX)
 Health: +5 à 6 (MAX)
 KnockbackResistance: 5 à 10%
 Enchantments:
-- ENCHANT:+4 (MAX)
-- ENCHANT:+3 (MAX)
-- ENCHANT:+3 (MAX)
+ENCHANT:+4 (MAX)
+ENCHANT:+3 (MAX)
+ENCHANT:+3 (MAX)
 
 Armes:
 MainHand:
