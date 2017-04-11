@@ -67,7 +67,8 @@ Un _commit_ se fait en remplissant le formulaire "Summary" et "Description", en 
 Même processus qu'un simple commit, mais cette fois votre demande sera soumise à l'approbation de la communauté. 
 Le bouton pour créer un _pull request_ se situe en haut à droite de l'interface de GitHub Desktop.
 Vous pourrez vous même suivre les demandes de pull request des autres sur le site, dans l'onglet du même nom.  
-Une fois qu'un pull request est approuvé par au moins 1 autre collaborateur, il pourra être intégré dans le master.  
+Une fois qu'un pull request est approuvé par au moins 1 autre collaborateur, il pourra être intégré dans le master.
+_Vous devez impérativement être à jour de master avant de pull request !_ 
 
 5 - BRAVO ! :tada: 
 Votre branche est intégré dans l'arbre ! Plus qu'à faire la fête !  
