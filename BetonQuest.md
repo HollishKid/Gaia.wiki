@@ -1,9 +1,10 @@
 ### Guide BetonQuest
 
-Ce plugin est développé par Co0sh et la documentation officielle et intégrale (en anglais) se trouve [ici](http://betonquest.betoncraft.pl/BetonQuestDevDocumentation.pdf).  
-Ce guide a pour objectif de former à BetonQuest, spécifiquement dans le développement de Gaïa.  
+Le plugin BetonQuest est développé par Co0sh et la documentation officielle et intégrale (en anglais) se trouve [ici](http://betonquest.betoncraft.pl/BetonQuestDevDocumentation.pdf). Vous aurez besoin de la consulter pour connaître toutes les possibilités de ce plugin.
 
-[Cliquez ici pour afficher le Tutoriel.](https://gaia-craft.fr/Ressources/BetonQuest-GuideparHollish.pdf)
+En revanche, il existe un guide qui a pour objectif de former à BetonQuest, spécifiquement dans le développement de Gaïa. Ce guide est non-officiel et sert majoritairement à familiariser les utilisateurs nouveaux avec le fonctionnement du plugin.
+
+[Cliquez ici pour afficher le Guide.](https://gaia-craft.fr/Ressources/BetonQuest-GuideparHollish.pdf)
 
 
 ***
